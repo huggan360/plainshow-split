@@ -5,7 +5,7 @@
     "license": "proprietary",
     "require": {
         "php": "^8.3",
-        "plainshow/kit": "^1.15"
+        "plainshow/kit": "^1.16"
     },
     "autoload": {
         "psr-4": { "Split\\": "app/src/" },
